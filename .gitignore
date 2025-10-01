@@ -23,3 +23,9 @@ dist-ssr
 *.sln
 *.sw?
 
+# Documentação auxiliar
+ESTRATEGIAS_CACHE.md
+INSTRUCOES.md
+INTERFACE_MODERNA.md
+SISTEMA_IMAGENS.md
+
